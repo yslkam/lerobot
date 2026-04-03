@@ -51,6 +51,7 @@ from lerobot.robots import (  # noqa: F401
     omx_follower,
     openarm_follower,
     so_follower,
+    kinova,
 )
 from lerobot.teleoperators import (  # noqa: F401
     TeleoperatorConfig,
