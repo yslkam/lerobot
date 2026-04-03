@@ -68,6 +68,14 @@ def make_robot_from_config(config: RobotConfig) -> Robot:
         from .bi_openarm_follower import BiOpenArmFollower
 
         return BiOpenArmFollower(config)
+    elif config.type == "kinova_gen3_lite":
+        from .kinova import KinovaGen3Lite
+
+        return KinovaGen3Lite(config)
+    elif config.type == "kinova_bi_gen3_lite":
+        from .kinova import KinovaBiGen3Lite
+
+        return KinovaBiGen3Lite(config)
     elif config.type == "mock_robot":
         from tests.mocks.mock_robot import MockRobot
 
